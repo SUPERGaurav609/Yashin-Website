@@ -43,18 +43,16 @@ export default function Navbar() {
       {/* Main Clevaro Navbar: Prominent Yashin Logo, Center Pill Navigation, Right Lime CTA Button */}
       <div className="max-w-7xl mx-auto px-4 sm:px-8 py-2.5 flex items-center justify-between gap-4">
         
-        {/* Brand Logo with Prominent Yashin Wordmark */}
-        <Link href="/" className="flex items-center group shrink-0">
-          <div className="bg-white px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-2xl border border-[#163b35]/12 shadow-sm group-hover:shadow-md group-hover:scale-[1.02] transition-all flex items-center justify-center">
-            <Image
-              src="/media/yashin-logo.jpg"
-              alt="Yashin Facilities Management & Services W.L.L."
-              width={180}
-              height={60}
-              priority
-              className="h-9 sm:h-11 w-auto object-contain"
-            />
-          </div>
+        {/* Brand Logo */}
+        <Link href="/" className="flex items-center shrink-0">
+          <Image
+            src="/media/yashin-logo.jpg"
+            alt="Yashin Facilities Management & Services W.L.L."
+            width={180}
+            height={60}
+            priority
+            className="h-10 sm:h-12 w-auto object-contain mix-blend-multiply"
+          />
         </Link>
 
         {/* Center Navigation Links (Exact Clevaro floating pill container) */}
