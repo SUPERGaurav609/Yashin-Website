@@ -22,7 +22,7 @@ export default function Navbar() {
   ];
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-[#f7f8f5]/85 backdrop-blur-md border-b border-[#163b35]/8">
+    <header className="sticky top-0 z-50 w-full bg-[#ffffff] border-b border-[#163b35]/8">
       
       {/* Clevaro Top Utility Row */}
       <div className="bg-[#163b35] text-[#ddede7] text-xs py-2 px-4 sm:px-8">
@@ -51,7 +51,7 @@ export default function Navbar() {
             width={180}
             height={60}
             priority
-            className="h-10 sm:h-12 w-auto object-contain mix-blend-multiply"
+            className="h-10 sm:h-12 w-auto object-contain"
           />
         </Link>
 
