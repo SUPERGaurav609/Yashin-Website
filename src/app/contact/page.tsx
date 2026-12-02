@@ -16,16 +16,16 @@ export default function ContactPage() {
       <Navbar />
 
       {/* Hero Banner with Modern Commercial Complex Headquarters Background */}
-      <section className="relative py-14 sm:py-18 bg-[#260045] text-white overflow-hidden">
+      <section className="relative py-14 sm:py-18 bg-black text-white overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
             src="/media/Gemini_Generated_Image_izp3vsizp3vsizp3.png"
             alt="Modern Commercial Headquarters & Operations"
             fill
             priority
-            className="object-cover opacity-50"
+            className="object-cover opacity-65"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#390066]/95 via-[#390066]/70 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/45 to-transparent" />
         </div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-8">
@@ -37,7 +37,7 @@ export default function ContactPage() {
               Contact Our Qatar Operations
             </h1>
             <p className="text-base sm:text-lg text-[#f3e8ff]/80 leading-relaxed font-normal">
-              Whether you need rapid site inspection, annual facilities maintenance contracts (AMC), 
+              Whether you need rapid site inspection, annual facilities maintenance contracts (AMC),
               or manpower mobilisation across Doha, reach out to our team directly.
             </p>
           </div>
@@ -48,7 +48,7 @@ export default function ContactPage() {
       <section className="py-14 bg-white border-b border-[#390066]/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-8">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-            
+
             <div className="p-6 rounded-3xl bg-[#faf8fc] border border-[#390066]/10 hover:border-[#390066]/30 hover:shadow-md transition-all">
               <Phone className="w-6 h-6 text-[#390066] mb-3" />
               <h4 className="text-xs font-bold text-[#645b70] uppercase tracking-wider mb-1">Mobile / Hotline</h4>
@@ -59,7 +59,7 @@ export default function ContactPage() {
             <div className="p-6 rounded-3xl bg-[#faf8fc] border border-[#390066]/10 hover:border-[#390066]/30 hover:shadow-md transition-all">
               <Mail className="w-6 h-6 text-[#390066] mb-3" />
               <h4 className="text-xs font-bold text-[#645b70] uppercase tracking-wider mb-1">Official Email</h4>
-              <p className="text-base font-bold text-[#390066] break-all">somuns713@gmail.com</p>
+              <p className="text-base font-bold text-[#390066] break-all">info@yashinfacilities.com </p>
               <p className="text-xs text-[#645b70] mt-1">Direct inquiries & tender documents</p>
             </div>
 

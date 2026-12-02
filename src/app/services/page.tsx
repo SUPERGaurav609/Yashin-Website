@@ -28,17 +28,17 @@ export default function ServicesPage() {
       <Navbar />
 
       {/* Header Banner with Media Backdrop */}
-      <section className="relative py-14 sm:py-18 bg-[#260045] text-white overflow-hidden">
+      <section className="relative py-14 sm:py-18 bg-black text-white overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
             src="/media/Gemini_Generated_Image_1wf6iz1wf6iz1wf6.png"
             alt="Qatar Engineering Infrastructure & Services"
             fill
             priority
-            className="object-cover opacity-50 object-center"
+            className="object-cover opacity-65 object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#390066]/95 via-[#390066]/70 to-[#390066]/40" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#260045] via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/45 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
         </div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-8">

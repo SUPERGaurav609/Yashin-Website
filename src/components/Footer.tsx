@@ -7,7 +7,7 @@ export default function Footer() {
       {/* Main Footer Links */}
       <div className="max-w-7xl mx-auto px-4 sm:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
-          
+
           <div className="lg:col-span-5">
             <Link href="/" className="inline-block mb-5">
               <Image
@@ -19,7 +19,7 @@ export default function Footer() {
               />
             </Link>
             <p className="text-sm text-[#f3e8ff]/80 leading-relaxed mb-5 max-w-sm font-normal">
-              Yashin Facilities Management & Services W.L.L. — Comprehensive facilities management, electro-mechanical engineering (MEP), 
+              Yashin Facilities Management & Services W.L.L. — Comprehensive facilities management, electro-mechanical engineering (MEP),
               fire protection, interior fit-outs, and commercial cleaning in Doha, Qatar.
             </p>
             <div className="text-xs font-bold text-[#ff6b00]">
@@ -55,7 +55,7 @@ export default function Footer() {
               <li>P.O. Box: 6288, Doha, Qatar</li>
               <li>Tel: +974 7771 5332</li>
               <li>Tel: +974 7776 2177</li>
-              <li>Email: somuns713@gmail.com</li>
+              <li>Email: info@yashinfacilities.com </li>
               <li>Managing Director: Md. Somun Abdul</li>
             </ul>
           </div>

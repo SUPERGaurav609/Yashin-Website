@@ -39,9 +39,9 @@ export default function ContactSection() {
   return (
     <section id="contact" className="py-12 sm:py-16 bg-[#ffffff] border-t border-[#390066]/8">
       <div className="max-w-7xl mx-auto px-4 sm:px-8">
-        
+
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-          
+
           {/* Left Details */}
           <div className="lg:col-span-5">
             <RevealOnScroll direction="left">
@@ -54,13 +54,13 @@ export default function ContactSection() {
               </h2>
 
               <p className="text-base text-[#645b70] mb-8 leading-relaxed font-normal">
-                Get in touch with our operations team in Doha for facility maintenance contracts, 
+                Get in touch with our operations team in Doha for facility maintenance contracts,
                 MEP installations, or commercial service quotes.
               </p>
 
               <div className="space-y-4">
-                
-                <motion.div 
+
+                <motion.div
                   whileHover={{ x: 4 }}
                   className="p-5 rounded-2xl bg-[#faf8fc] border border-[#390066]/8 transition-colors"
                 >
@@ -73,17 +73,17 @@ export default function ContactSection() {
                   </a>
                 </motion.div>
 
-                <motion.div 
+                <motion.div
                   whileHover={{ x: 4 }}
                   className="p-5 rounded-2xl bg-[#faf8fc] border border-[#390066]/8 transition-colors"
                 >
                   <p className="text-xs font-bold text-[#645b70] uppercase tracking-wider mb-1">Email Address</p>
-                  <a href="mailto:somuns713@gmail.com" className="text-base font-bold text-[#390066] block hover:text-[#645b70] transition-colors">
-                    somuns713@gmail.com
+                  <a href="mailto:info@yashinfacilities.com " className="text-base font-bold text-[#390066] block hover:text-[#645b70] transition-colors">
+                    info@yashinfacilities.com
                   </a>
                 </motion.div>
 
-                <motion.div 
+                <motion.div
                   whileHover={{ x: 4 }}
                   className="p-5 rounded-2xl bg-[#faf8fc] border border-[#390066]/8 transition-colors"
                 >

@@ -22,16 +22,16 @@ export default function AboutPage() {
       <Navbar />
 
       {/* Hero Banner with Corporate Leadership & Skyline Background */}
-      <section className="relative py-14 sm:py-18 bg-[#260045] text-white overflow-hidden">
+      <section className="relative py-14 sm:py-18 bg-black text-white overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
             src="/media/Gemini_Generated_Image_28mi0w28mi0w28mi.png"
             alt="Corporate Partnership & Engineering Qatar"
             fill
             priority
-            className="object-cover opacity-50"
+            className="object-cover opacity-65"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#390066]/95 via-[#390066]/70 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/45 to-transparent" />
         </div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-8">
