@@ -9,27 +9,17 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
           
           <div className="lg:col-span-5">
-            <div className="flex items-center gap-3.5 mb-4">
-              <div className="relative w-12 h-12 rounded-2xl overflow-hidden bg-white p-1 border border-white/20 shadow-md flex items-center justify-center shrink-0">
-                <Image
-                  src="/media/yashin-logo.png"
-                  alt="Yashin Facilities Management FMS Logo"
-                  width={44}
-                  height={44}
-                  className="object-contain"
-                />
-              </div>
-              <div className="flex flex-col">
-                <span className="text-xl font-black tracking-tight text-white uppercase leading-none">
-                  Yashin Facilities
-                </span>
-                <span className="text-[10px] text-[#d8f36a] font-bold tracking-wider uppercase mt-1">
-                  Management & Services W.L.L.
-                </span>
-              </div>
-            </div>
-            <p className="text-sm text-[#ddede7]/70 leading-relaxed mb-6 max-w-sm font-normal">
-              Comprehensive facilities management, electro-mechanical engineering (MEP), 
+            <Link href="/" className="inline-flex bg-white px-5 py-3 rounded-2xl border border-white/20 shadow-lg hover:scale-[1.02] transition-transform mb-5">
+              <Image
+                src="/media/yashin-logo.jpg"
+                alt="Yashin Facilities Management & Services W.L.L."
+                width={225}
+                height={75}
+                className="h-12 sm:h-14 w-auto object-contain"
+              />
+            </Link>
+            <p className="text-sm text-[#ddede7]/80 leading-relaxed mb-5 max-w-sm font-normal">
+              Yashin Facilities Management & Services W.L.L. — Comprehensive facilities management, electro-mechanical engineering (MEP), 
               fire protection, interior fit-outs, and commercial cleaning in Doha, Qatar.
             </p>
             <div className="text-xs font-bold text-[#d8f36a]">

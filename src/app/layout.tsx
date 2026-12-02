@@ -20,6 +20,9 @@ export const metadata: Metadata = {
   title: "Yashin Facilities Management & Services W.L.L. | Doha, Qatar",
   description: "Leader in MEP, Civil Construction, Firefighting, Architectural Fit-outs, and Professional Facility Management Services in Doha, Qatar. C.R. No: 191809.",
   keywords: "Facilities Management Qatar, MEP Doha, Cleaning Services Qatar, Civil Contracting, Fire Alarm System Qatar, Yashin Facilities WLL",
+  icons: {
+    icon: "/media/yashin-logo.jpg",
+  },
 };
 
 export default function RootLayout({
