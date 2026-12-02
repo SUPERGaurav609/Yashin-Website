@@ -46,7 +46,7 @@ export default function Navbar() {
         {/* Brand Logo */}
         <Link href="/" className="flex items-center shrink-0">
           <Image
-            src="/media/yashin-logo.jpg"
+            src="/media/yashin-logo-color.png"
             alt="Yashin Facilities Management & Services W.L.L."
             width={180}
             height={60}
