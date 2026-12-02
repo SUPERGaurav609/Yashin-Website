@@ -22,18 +22,18 @@ export default function Navbar() {
   ];
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-[#ffffff] border-b border-[#163b35]/8">
+    <header className="sticky top-0 z-50 w-full bg-[#ffffff] border-b border-[#390066]/8">
       
       {/* Clevaro Top Utility Row */}
-      <div className="bg-[#163b35] text-[#ddede7] text-xs py-2 px-4 sm:px-8">
+      <div className="bg-[#390066] text-[#f3e8ff] text-xs py-2 px-4 sm:px-8">
         <div className="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
           <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-[#d8f36a] inline-block animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-[#ff6b00] inline-block animate-pulse" />
             <span className="font-semibold text-white">Yashin Facilities Management & Services W.L.L.</span>
-            <span className="hidden sm:inline text-[#ddede7]/80">| C.R. No: 191809 • Doha, Qatar</span>
+            <span className="hidden sm:inline text-[#f3e8ff]/80">| C.R. No: 191809 • Doha, Qatar</span>
           </div>
           <div className="flex items-center space-x-6 text-xs font-medium">
-            <a href="tel:+97477715332" className="hover:text-[#d8f36a] transition-colors">
+            <a href="tel:+97477715332" className="hover:text-[#ff6b00] transition-colors">
               Tel: +974 7771 5332 / 7776 2177
             </a>
           </div>
@@ -56,7 +56,7 @@ export default function Navbar() {
         </Link>
 
         {/* Center Navigation Links (Exact Clevaro floating pill container) */}
-        <nav className="hidden md:flex items-center bg-[#ffffff] px-6 py-2 rounded-full border border-[#163b35]/8 shadow-xs space-x-7 text-sm font-semibold text-[#17201d]">
+        <nav className="hidden md:flex items-center bg-[#ffffff] px-6 py-2 rounded-full border border-[#390066]/8 shadow-xs space-x-7 text-sm font-semibold text-[#1d122b]">
           {navLinks.map((link) => {
             const isActive = pathname === link.href;
             return (
@@ -65,15 +65,15 @@ export default function Navbar() {
                 href={link.href}
                 className={`transition-colors py-1 relative ${
                   isActive
-                    ? "text-[#163b35] font-bold"
-                    : "text-[#5e6b66] hover:text-[#163b35]"
+                    ? "text-[#390066] font-bold"
+                    : "text-[#645b70] hover:text-[#390066]"
                 }`}
               >
                 {link.label}
                 {isActive && (
                   <motion.div
                     layoutId="activeNavIndicator"
-                    className="absolute -bottom-1 left-0 right-0 h-0.5 bg-[#163b35] rounded-full"
+                    className="absolute -bottom-1 left-0 right-0 h-0.5 bg-[#390066] rounded-full"
                     transition={{ type: "spring", stiffness: 380, damping: 30 }}
                   />
                 )}
@@ -86,10 +86,10 @@ export default function Navbar() {
         <div className="hidden lg:flex items-center space-x-3">
           <button
             onClick={() => setIsModalOpen(true)}
-            className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#d8f36a] hover:bg-[#c8e658] text-[#163b35] font-bold text-xs tracking-tight transition-all shadow-xs hover:scale-105 cursor-pointer"
+            className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-gradient-to-r from-[#ff6b00] to-[#ff5b00] hover:from-[#ff5b00] hover:to-[#e65100] text-white font-bold text-xs tracking-tight transition-all shadow-xs hover:scale-105 cursor-pointer"
           >
             <span>Book Consultation</span>
-            <ArrowUpRight className="w-3.5 h-3.5 text-[#163b35]" />
+            <ArrowUpRight className="w-3.5 h-3.5 text-[#390066]" />
           </button>
         </div>
 
@@ -97,7 +97,7 @@ export default function Navbar() {
         <div className="flex md:hidden items-center">
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="p-2 rounded-xl text-[#163b35] hover:bg-[#ddede7] transition-colors"
+            className="p-2 rounded-xl text-[#390066] hover:bg-[#f3e8ff] transition-colors"
             aria-label="Toggle menu"
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -113,7 +113,7 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-[#ffffff] border-b border-[#163b35]/10 px-6 py-6 overflow-hidden"
+            className="md:hidden bg-[#ffffff] border-b border-[#390066]/10 px-6 py-6 overflow-hidden"
           >
             <div className="flex flex-col space-y-4">
               {navLinks.map((link) => (
@@ -122,19 +122,19 @@ export default function Navbar() {
                   href={link.href}
                   onClick={() => setMobileMenuOpen(false)}
                   className={`text-base font-bold transition-colors ${
-                    pathname === link.href ? "text-[#163b35]" : "text-[#5e6b66]"
+                    pathname === link.href ? "text-[#390066]" : "text-[#645b70]"
                   }`}
                 >
                   {link.label}
                 </Link>
               ))}
-              <div className="pt-4 border-t border-[#163b35]/10">
+              <div className="pt-4 border-t border-[#390066]/10">
                 <button
                   onClick={() => {
                     setMobileMenuOpen(false);
                     setIsModalOpen(true);
                   }}
-                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#d8f36a] text-[#163b35] font-bold text-sm tracking-tight cursor-pointer"
+                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-[#ff6b00] to-[#ff5b00] text-white font-bold text-sm tracking-tight cursor-pointer"
                 >
                   <span>Book Consultation</span>
                   <ArrowUpRight className="w-4 h-4" />

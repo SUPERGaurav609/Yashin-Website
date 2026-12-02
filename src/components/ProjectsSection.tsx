@@ -53,26 +53,26 @@ const projects = [
 
 export default function ProjectsSection() {
   return (
-    <section id="projects" className="py-12 sm:py-16 bg-[#f7f8f5] border-t border-[#163b35]/8">
+    <section id="projects" className="py-12 sm:py-16 bg-[#faf8fc] border-t border-[#390066]/8">
       <div className="max-w-7xl mx-auto px-4 sm:px-8">
         
         {/* Clevaro Header */}
         <RevealOnScroll direction="up">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
             <div className="max-w-2xl">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#ddede7] text-[#163b35] text-xs font-semibold mb-3">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#f3e8ff] text-[#390066] text-xs font-semibold mb-3">
                 <span>Loved by Clean Spaces Everywhere</span>
               </div>
-              <h2 className="text-3xl sm:text-5xl font-black text-[#163b35] tracking-tight">
+              <h2 className="text-3xl sm:text-5xl font-black text-[#390066] tracking-tight">
                 Real Projects Executed in Qatar.
               </h2>
-              <p className="mt-4 text-[#5e6b66] text-base leading-relaxed">
+              <p className="mt-4 text-[#645b70] text-base leading-relaxed">
                 A track record of precision, technical compliance, and timely delivery across Qatar's private and commercial sectors.
               </p>
             </div>
 
             <div className="shrink-0">
-              <span className="px-4 py-2 rounded-full bg-[#ffffff] border border-[#163b35]/10 text-xs font-bold text-[#163b35] shadow-xs">
+              <span className="px-4 py-2 rounded-full bg-[#ffffff] border border-[#390066]/10 text-xs font-bold text-[#390066] shadow-xs">
                 100% Safety Compliance
               </span>
             </div>
@@ -85,11 +85,11 @@ export default function ProjectsSection() {
             <RevealOnScroll key={idx} direction="up" delay={idx * 0.08}>
               <motion.div
                 whileHover={{ y: -8, rotate: idx % 2 === 0 ? -1.2 : 1.2, transition: { duration: 0.25 } }}
-                className="overflow-hidden rounded-3xl bg-[#ffffff] border border-[#163b35]/8 hover:border-[#163b35] hover:shadow-2xl transition-all duration-300 flex flex-col justify-between h-full group"
+                className="overflow-hidden rounded-3xl bg-[#ffffff] border border-[#390066]/8 hover:border-[#390066] hover:shadow-2xl transition-all duration-300 flex flex-col justify-between h-full group"
               >
                 <div>
                   {/* Project Image */}
-                  <div className="relative w-full h-52 overflow-hidden bg-[#163b35]/5">
+                  <div className="relative w-full h-52 overflow-hidden bg-[#390066]/5">
                     <Image
                       src={item.image}
                       alt={item.title}
@@ -97,34 +97,34 @@ export default function ProjectsSection() {
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute top-4 left-4">
-                      <span className="text-xs font-bold text-[#5e6b66] uppercase tracking-wider px-3 py-1 rounded-full bg-[#ffffff]/90 backdrop-blur-xs border border-[#163b35]/8 shadow-xs">
+                      <span className="text-xs font-bold text-[#645b70] uppercase tracking-wider px-3 py-1 rounded-full bg-[#ffffff]/90 backdrop-blur-xs border border-[#390066]/8 shadow-xs">
                         {item.category}
                       </span>
                     </div>
                     <div className="absolute top-4 right-4">
-                      <span className="text-xs font-bold text-[#163b35] px-3 py-1 rounded-full bg-[#ddede7]/90 backdrop-blur-xs shadow-xs">
+                      <span className="text-xs font-bold text-[#390066] px-3 py-1 rounded-full bg-[#f3e8ff]/90 backdrop-blur-xs shadow-xs">
                         {item.location}
                       </span>
                     </div>
                   </div>
 
                   <div className="p-8">
-                    <h3 className="text-xl font-bold text-[#163b35] mb-3 leading-snug">
+                    <h3 className="text-xl font-bold text-[#390066] mb-3 leading-snug">
                       {item.title}
                     </h3>
                     
-                    <p className="text-sm text-[#5e6b66] leading-relaxed">
+                    <p className="text-sm text-[#645b70] leading-relaxed">
                       {item.description}
                     </p>
                   </div>
                 </div>
 
                 <div className="p-8 pt-0">
-                  <div className="pt-4 border-t border-[#163b35]/8 flex items-center justify-between">
-                    <span className="text-xs font-semibold text-[#5e6b66]">Scope Completed</span>
-                    <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#163b35]">
+                  <div className="pt-4 border-t border-[#390066]/8 flex items-center justify-between">
+                    <span className="text-xs font-semibold text-[#645b70]">Scope Completed</span>
+                    <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#390066]">
                       <span>Verified</span>
-                      <CheckCircle2 className="w-3.5 h-3.5 text-[#163b35]" />
+                      <CheckCircle2 className="w-3.5 h-3.5 text-[#390066]" />
                     </span>
                   </div>
                 </div>

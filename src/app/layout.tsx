@@ -32,7 +32,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`scroll-smooth ${plusJakarta.variable} ${outfit.variable}`}>
-      <body className="min-h-screen bg-[#f7f8f5] text-[#17201d] antialiased selection:bg-[#d8f36a] selection:text-[#163b35] font-sans">
+      <body className="min-h-screen bg-[#faf8fc] text-[#1d122b] antialiased selection:bg-[#ff6b00] selection:text-[#390066] font-sans">
         {children}
       </body>
     </html>

@@ -96,19 +96,19 @@ export default function ServicesSection() {
   const filtered = activeTab === "all" ? services : services.filter(s => s.category === activeTab);
 
   return (
-    <section id="services" className="py-12 sm:py-16 bg-[#ffffff] border-t border-[#163b35]/8">
+    <section id="services" className="py-12 sm:py-16 bg-[#ffffff] border-t border-[#390066]/8">
       <div className="max-w-7xl mx-auto px-4 sm:px-8">
         
         {/* Clevaro Section Header: Exact Subheading & H2 */}
         <RevealOnScroll direction="up">
           <div className="max-w-2xl mb-12">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#ddede7] text-[#163b35] text-xs font-semibold mb-3">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#f3e8ff] text-[#390066] text-xs font-semibold mb-3">
               <span>Services & Solutions</span>
             </div>
-            <h2 className="text-3xl sm:text-5xl font-black text-[#163b35] tracking-tight">
+            <h2 className="text-3xl sm:text-5xl font-black text-[#390066] tracking-tight">
               Cleaning That Fits Your Life.
             </h2>
-            <p className="mt-4 text-[#5e6b66] text-base sm:text-lg leading-relaxed">
+            <p className="mt-4 text-[#645b70] text-base sm:text-lg leading-relaxed">
               From weekly MEP maintenance to large-scale structural fit-outs and professional cleaning, 
               every service is delivered by trained, insured Qatar professionals.
             </p>
@@ -124,8 +124,8 @@ export default function ServicesSection() {
                 onClick={() => setActiveTab(cat.id)}
                 className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all duration-200 ${
                   activeTab === cat.id
-                    ? "bg-[#163b35] text-[#d8f36a] shadow-xs scale-105"
-                    : "bg-[#f7f8f5] text-[#5e6b66] hover:bg-[#ddede7] hover:text-[#163b35]"
+                    ? "bg-[#390066] text-[#ff6b00] shadow-xs scale-105"
+                    : "bg-[#faf8fc] text-[#645b70] hover:bg-[#f3e8ff] hover:text-[#390066]"
                 }`}
               >
                 {cat.label}
@@ -145,11 +145,11 @@ export default function ServicesSection() {
                 exit={{ opacity: 0, scale: 0.96 }}
                 transition={{ duration: 0.3, delay: idx * 0.04 }}
                 whileHover={{ y: -8, rotate: idx % 2 === 0 ? 1 : -1, transition: { duration: 0.25 } }}
-                className="rounded-3xl bg-[#f7f8f5] overflow-hidden border border-[#163b35]/8 hover:border-[#163b35] hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group"
+                className="rounded-3xl bg-[#faf8fc] overflow-hidden border border-[#390066]/8 hover:border-[#390066] hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group"
               >
                 <div>
                   {/* Card Image */}
-                  <div className="relative w-full h-48 overflow-hidden bg-[#163b35]/5">
+                  <div className="relative w-full h-48 overflow-hidden bg-[#390066]/5">
                     <Image
                       src={service.image}
                       alt={service.title}
@@ -157,7 +157,7 @@ export default function ServicesSection() {
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute top-4 left-4">
-                      <span className="px-3 py-1 rounded-full bg-[#ffffff]/90 backdrop-blur-xs border border-[#163b35]/8 text-xs font-bold text-[#163b35] shadow-xs">
+                      <span className="px-3 py-1 rounded-full bg-[#ffffff]/90 backdrop-blur-xs border border-[#390066]/8 text-xs font-bold text-[#390066] shadow-xs">
                         {service.tag}
                       </span>
                     </div>
@@ -165,18 +165,18 @@ export default function ServicesSection() {
 
                   <div className="p-8">
                     {/* Title & Description */}
-                    <h3 className="text-xl font-bold text-[#163b35] mb-3 leading-snug">
+                    <h3 className="text-xl font-bold text-[#390066] mb-3 leading-snug">
                       {service.title}
                     </h3>
-                    <p className="text-sm text-[#5e6b66] leading-relaxed mb-6">
+                    <p className="text-sm text-[#645b70] leading-relaxed mb-6">
                       {service.description}
                     </p>
 
                     {/* Bullets */}
                     <ul className="space-y-2 mb-2">
                       {service.highlights.map((item, i) => (
-                        <li key={i} className="flex items-center gap-2 text-xs font-medium text-[#17201d]">
-                          <Check className="w-4 h-4 text-[#163b35] shrink-0" />
+                        <li key={i} className="flex items-center gap-2 text-xs font-medium text-[#1d122b]">
+                          <Check className="w-4 h-4 text-[#390066] shrink-0" />
                           <span>{item}</span>
                         </li>
                       ))}
@@ -186,14 +186,14 @@ export default function ServicesSection() {
 
                 {/* Bottom Action */}
                 <div className="p-8 pt-0">
-                  <div className="pt-4 border-t border-[#163b35]/8 flex items-center justify-between">
-                    <span className="text-xs font-semibold text-[#5e6b66]">State of Qatar</span>
+                  <div className="pt-4 border-t border-[#390066]/8 flex items-center justify-between">
+                    <span className="text-xs font-semibold text-[#645b70]">State of Qatar</span>
                     <Link
                       href="/contact"
-                      className="inline-flex items-center gap-1.5 text-xs font-bold text-[#163b35] hover:text-[#5e6b66] transition-colors"
+                      className="inline-flex items-center gap-1.5 text-xs font-bold text-[#390066] hover:text-[#645b70] transition-colors"
                     >
                       <span>Request Details</span>
-                      <ArrowRight className="w-3.5 h-3.5 text-[#163b35]" />
+                      <ArrowRight className="w-3.5 h-3.5 text-[#390066]" />
                     </Link>
                   </div>
                 </div>

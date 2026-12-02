@@ -92,10 +92,10 @@ export default function EnquiryModal({ isOpen, onClose }: EnquiryModalProps) {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.95, y: 15 }}
             transition={{ type: "spring", stiffness: 350, damping: 25 }}
-            className="relative w-full max-w-xl bg-white rounded-3xl shadow-2xl border border-[#163b35]/20 overflow-hidden z-[9999] my-auto"
+            className="relative w-full max-w-xl bg-white rounded-3xl shadow-2xl border border-[#390066]/20 overflow-hidden z-[9999] my-auto"
           >
             {/* Header */}
-            <div className="relative bg-[#163b35] text-white p-6 sm:p-7">
+            <div className="relative bg-[#390066] text-white p-6 sm:p-7">
               <button
                 onClick={handleReset}
                 className="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors cursor-pointer"
@@ -104,13 +104,13 @@ export default function EnquiryModal({ isOpen, onClose }: EnquiryModalProps) {
                 <X className="w-5 h-5" />
               </button>
 
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#ddede7]/20 text-[#d8f36a] text-xs font-bold uppercase tracking-wider mb-2">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#f3e8ff]/20 text-[#ff6b00] text-xs font-bold uppercase tracking-wider mb-2">
                 <span>Free Consultation • State of Qatar</span>
               </span>
               <h3 className="text-2xl sm:text-3xl font-black tracking-tight text-white">
                 Book a Consultation
               </h3>
-              <p className="text-xs sm:text-sm text-[#ddede7]/80 mt-1 font-normal leading-relaxed">
+              <p className="text-xs sm:text-sm text-[#f3e8ff]/80 mt-1 font-normal leading-relaxed">
                 Connect with our Qatar operations team for facilities management, MEP contracting, or commercial tenders.
               </p>
             </div>
@@ -119,17 +119,17 @@ export default function EnquiryModal({ isOpen, onClose }: EnquiryModalProps) {
             <div className="p-6 sm:p-7 max-h-[72vh] overflow-y-auto">
               {submitted ? (
                 <div className="py-8 text-center flex flex-col items-center">
-                  <div className="w-16 h-16 rounded-full bg-[#ddede7] text-[#163b35] flex items-center justify-center mb-4">
-                    <CheckCircle2 className="w-8 h-8 text-[#163b35]" />
+                  <div className="w-16 h-16 rounded-full bg-[#f3e8ff] text-[#390066] flex items-center justify-center mb-4">
+                    <CheckCircle2 className="w-8 h-8 text-[#390066]" />
                   </div>
-                  <h4 className="text-2xl font-bold text-[#163b35] mb-2">Consultation Request Received!</h4>
-                  <p className="text-sm text-[#5e6b66] max-w-md mx-auto leading-relaxed mb-6 font-normal">
-                    Thank you, <strong className="text-[#163b35]">{form.name || "Client"}</strong>. Our Doha technical 
+                  <h4 className="text-2xl font-bold text-[#390066] mb-2">Consultation Request Received!</h4>
+                  <p className="text-sm text-[#645b70] max-w-md mx-auto leading-relaxed mb-6 font-normal">
+                    Thank you, <strong className="text-[#390066]">{form.name || "Client"}</strong>. Our Doha technical 
                     operations team will review your requirement and call you back promptly.
                   </p>
                   <button
                     onClick={handleReset}
-                    className="px-8 py-3 rounded-full bg-[#163b35] text-[#d8f36a] text-xs font-bold hover:bg-[#0d2723] transition-all cursor-pointer"
+                    className="px-8 py-3 rounded-full bg-[#390066] text-[#ff6b00] text-xs font-bold hover:bg-[#260045] transition-all cursor-pointer"
                   >
                     Close Window
                   </button>
@@ -138,35 +138,35 @@ export default function EnquiryModal({ isOpen, onClose }: EnquiryModalProps) {
                 <form onSubmit={handleSubmit} className="space-y-4">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                     <div>
-                      <label className="block text-xs font-bold text-[#163b35] uppercase tracking-wider mb-1">
+                      <label className="block text-xs font-bold text-[#390066] uppercase tracking-wider mb-1">
                         Your Full Name *
                       </label>
                       <div className="relative">
-                        <User className="w-4 h-4 text-[#5e6b66] absolute left-3.5 top-3.5" />
+                        <User className="w-4 h-4 text-[#645b70] absolute left-3.5 top-3.5" />
                         <input
                           type="text"
                           required
                           value={form.name}
                           onChange={(e) => setForm({ ...form, name: e.target.value })}
                           placeholder="e.g. Abdullah Al-Thani"
-                          className="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-[#f7f8f5] border border-[#163b35]/12 text-[#17201d] text-sm focus:outline-none focus:border-[#163b35] focus:bg-white transition-all"
+                          className="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-[#faf8fc] border border-[#390066]/12 text-[#1d122b] text-sm focus:outline-none focus:border-[#390066] focus:bg-white transition-all"
                         />
                       </div>
                     </div>
 
                     <div>
-                      <label className="block text-xs font-bold text-[#163b35] uppercase tracking-wider mb-1">
+                      <label className="block text-xs font-bold text-[#390066] uppercase tracking-wider mb-1">
                         Company / Property *
                       </label>
                       <div className="relative">
-                        <Building className="w-4 h-4 text-[#5e6b66] absolute left-3.5 top-3.5" />
+                        <Building className="w-4 h-4 text-[#645b70] absolute left-3.5 top-3.5" />
                         <input
                           type="text"
                           required
                           value={form.company}
                           onChange={(e) => setForm({ ...form, company: e.target.value })}
                           placeholder="e.g. Commercial Complex"
-                          className="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-[#f7f8f5] border border-[#163b35]/12 text-[#17201d] text-sm focus:outline-none focus:border-[#163b35] focus:bg-white transition-all"
+                          className="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-[#faf8fc] border border-[#390066]/12 text-[#1d122b] text-sm focus:outline-none focus:border-[#390066] focus:bg-white transition-all"
                         />
                       </div>
                     </div>
@@ -174,47 +174,47 @@ export default function EnquiryModal({ isOpen, onClose }: EnquiryModalProps) {
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                     <div>
-                      <label className="block text-xs font-bold text-[#163b35] uppercase tracking-wider mb-1">
+                      <label className="block text-xs font-bold text-[#390066] uppercase tracking-wider mb-1">
                         Qatar Contact Phone *
                       </label>
                       <div className="relative">
-                        <Phone className="w-4 h-4 text-[#5e6b66] absolute left-3.5 top-3.5" />
+                        <Phone className="w-4 h-4 text-[#645b70] absolute left-3.5 top-3.5" />
                         <input
                           type="tel"
                           required
                           value={form.phone}
                           onChange={(e) => setForm({ ...form, phone: e.target.value })}
                           placeholder="+974 XXXX XXXX"
-                          className="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-[#f7f8f5] border border-[#163b35]/12 text-[#17201d] text-sm focus:outline-none focus:border-[#163b35] focus:bg-white transition-all"
+                          className="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-[#faf8fc] border border-[#390066]/12 text-[#1d122b] text-sm focus:outline-none focus:border-[#390066] focus:bg-white transition-all"
                         />
                       </div>
                     </div>
 
                     <div>
-                      <label className="block text-xs font-bold text-[#163b35] uppercase tracking-wider mb-1">
+                      <label className="block text-xs font-bold text-[#390066] uppercase tracking-wider mb-1">
                         Email Address
                       </label>
                       <div className="relative">
-                        <Mail className="w-4 h-4 text-[#5e6b66] absolute left-3.5 top-3.5" />
+                        <Mail className="w-4 h-4 text-[#645b70] absolute left-3.5 top-3.5" />
                         <input
                           type="email"
                           value={form.email}
                           onChange={(e) => setForm({ ...form, email: e.target.value })}
                           placeholder="name@company.com"
-                          className="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-[#f7f8f5] border border-[#163b35]/12 text-[#17201d] text-sm focus:outline-none focus:border-[#163b35] focus:bg-white transition-all"
+                          className="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-[#faf8fc] border border-[#390066]/12 text-[#1d122b] text-sm focus:outline-none focus:border-[#390066] focus:bg-white transition-all"
                         />
                       </div>
                     </div>
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold text-[#163b35] uppercase tracking-wider mb-1">
+                    <label className="block text-xs font-bold text-[#390066] uppercase tracking-wider mb-1">
                       Required Service Discipline *
                     </label>
                     <select
                       value={form.service}
                       onChange={(e) => setForm({ ...form, service: e.target.value })}
-                      className="w-full px-4 py-2.5 rounded-2xl bg-[#f7f8f5] border border-[#163b35]/12 text-[#17201d] text-sm focus:outline-none focus:border-[#163b35] focus:bg-white transition-all"
+                      className="w-full px-4 py-2.5 rounded-2xl bg-[#faf8fc] border border-[#390066]/12 text-[#1d122b] text-sm focus:outline-none focus:border-[#390066] focus:bg-white transition-all"
                     >
                       <option value="mep">Electro-Mechanical (MEP) & Substation</option>
                       <option value="plumbing">Commercial & Industrial Plumbing</option>
@@ -230,7 +230,7 @@ export default function EnquiryModal({ isOpen, onClose }: EnquiryModalProps) {
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold text-[#163b35] uppercase tracking-wider mb-1">
+                    <label className="block text-xs font-bold text-[#390066] uppercase tracking-wider mb-1">
                       Scope / Project Details
                     </label>
                     <textarea
@@ -238,7 +238,7 @@ export default function EnquiryModal({ isOpen, onClose }: EnquiryModalProps) {
                       value={form.scope}
                       onChange={(e) => setForm({ ...form, scope: e.target.value })}
                       placeholder="Briefly describe your requirements, location in Qatar, or timeline..."
-                      className="w-full px-4 py-2.5 rounded-2xl bg-[#f7f8f5] border border-[#163b35]/12 text-[#17201d] text-sm focus:outline-none focus:border-[#163b35] focus:bg-white transition-all resize-none"
+                      className="w-full px-4 py-2.5 rounded-2xl bg-[#faf8fc] border border-[#390066]/12 text-[#1d122b] text-sm focus:outline-none focus:border-[#390066] focus:bg-white transition-all resize-none"
                     />
                   </div>
 
@@ -246,12 +246,12 @@ export default function EnquiryModal({ isOpen, onClose }: EnquiryModalProps) {
                     <button
                       type="submit"
                       disabled={loading}
-                      className="w-full inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-[#d8f36a] hover:bg-[#c8e658] text-[#163b35] font-black text-sm tracking-tight transition-all shadow-md cursor-pointer disabled:opacity-50"
+                      className="w-full inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-gradient-to-r from-[#ff6b00] to-[#ff5b00] hover:from-[#ff5b00] hover:to-[#e65100] text-white font-black text-sm tracking-tight transition-all shadow-md cursor-pointer disabled:opacity-50"
                     >
                       <span>{loading ? "Submitting Inquiry..." : "Submit Consultation Request"}</span>
-                      <ArrowRight className="w-4 h-4 text-[#163b35]" />
+                      <ArrowRight className="w-4 h-4 text-[#390066]" />
                     </button>
-                    <p className="text-[11px] text-[#5e6b66] text-center mt-2">
+                    <p className="text-[11px] text-[#645b70] text-center mt-2">
                       State of Qatar C.R. No: 191809 • Immediate technical response
                     </p>
                   </div>

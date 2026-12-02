@@ -83,11 +83,11 @@ export default function ProjectsPage() {
   ];
 
   return (
-    <main className="min-h-screen flex flex-col bg-[#f7f8f5]">
+    <main className="min-h-screen flex flex-col bg-[#faf8fc]">
       <Navbar />
 
       {/* Header Banner with On-Site Engineering Infrastructure Background */}
-      <section className="relative py-14 sm:py-18 bg-[#0e2722] text-white overflow-hidden">
+      <section className="relative py-14 sm:py-18 bg-[#260045] text-white overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
             src="/media/Gemini_Generated_Image_2dwom2dwom2dwom2.png"
@@ -96,19 +96,19 @@ export default function ProjectsPage() {
             priority
             className="object-cover opacity-50"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#163b35]/95 via-[#163b35]/70 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#390066]/95 via-[#390066]/70 to-transparent" />
         </div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-8">
           <RevealOnScroll direction="up">
             <div className="max-w-3xl">
-              <span className="px-3.5 py-1.5 rounded-full bg-[#ddede7]/20 text-[#d8f36a] text-xs font-semibold uppercase tracking-wider mb-4 inline-block">
+              <span className="px-3.5 py-1.5 rounded-full bg-[#f3e8ff]/20 text-[#ff6b00] text-xs font-semibold uppercase tracking-wider mb-4 inline-block">
                 Photographic Evidence • Qatar Job Sites
               </span>
               <h1 className="text-4xl sm:text-6xl font-black tracking-tight text-white mb-6">
                 Our Projects & Site Execution
               </h1>
-              <p className="text-base sm:text-lg text-[#ddede7]/80 leading-relaxed font-normal">
+              <p className="text-base sm:text-lg text-[#f3e8ff]/80 leading-relaxed font-normal">
                 Direct photographic documentation from our field projects across Doha, Qatar — 
                 spanning glass glazing facades, pump room installations, utility trenching, and false ceilings.
               </p>
@@ -118,16 +118,16 @@ export default function ProjectsPage() {
       </section>
 
       {/* Main Project Portfolio Grid with Photographic Media */}
-      <section className="py-12 sm:py-16 bg-white border-b border-[#163b35]/8">
+      <section className="py-12 sm:py-16 bg-white border-b border-[#390066]/8">
         <div className="max-w-7xl mx-auto px-4 sm:px-8">
           
           <RevealOnScroll direction="up">
             <div className="max-w-2xl mb-14">
-              <span className="text-xs font-bold text-[#5e6b66] uppercase tracking-wider">Brochure Deliverables</span>
-              <h2 className="text-3xl sm:text-5xl font-black text-[#163b35] tracking-tight mt-2">
+              <span className="text-xs font-bold text-[#645b70] uppercase tracking-wider">Brochure Deliverables</span>
+              <h2 className="text-3xl sm:text-5xl font-black text-[#390066] tracking-tight mt-2">
                 On-Site Engineering Portfolio
               </h2>
-              <p className="mt-4 text-[#5e6b66] text-base">
+              <p className="mt-4 text-[#645b70] text-base">
                 Every project represents strict compliance with Qatar Civil Defense, architectural accuracy, 
                 and uncompromising workmanship.
               </p>
@@ -137,7 +137,7 @@ export default function ProjectsPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {photoProjects.map((item, idx) => (
               <RevealOnScroll key={idx} direction="up" delay={idx * 0.06}>
-                <div className="overflow-hidden rounded-3xl bg-[#f7f8f5] border border-[#163b35]/8 hover:border-[#163b35]/30 hover:bg-white hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 cursor-pointer flex flex-col justify-between h-full group">
+                <div className="overflow-hidden rounded-3xl bg-[#faf8fc] border border-[#390066]/8 hover:border-[#390066]/30 hover:bg-white hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 cursor-pointer flex flex-col justify-between h-full group">
                   <div>
                     {/* Project Image */}
                     <div className="relative w-full h-64 overflow-hidden">
@@ -148,37 +148,37 @@ export default function ProjectsPage() {
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                       />
                       <div className="absolute top-4 left-4">
-                        <span className="px-3 py-1 rounded-full bg-white/90 backdrop-blur-xs text-xs font-bold text-[#163b35] shadow-xs">
+                        <span className="px-3 py-1 rounded-full bg-white/90 backdrop-blur-xs text-xs font-bold text-[#390066] shadow-xs">
                           {item.category}
                         </span>
                       </div>
                       <div className="absolute top-4 right-4">
-                        <span className="px-3 py-1 rounded-full bg-[#163b35]/90 text-[#d8f36a] text-xs font-bold shadow-xs">
+                        <span className="px-3 py-1 rounded-full bg-[#390066]/90 text-[#ff6b00] text-xs font-bold shadow-xs">
                           {item.source}
                         </span>
                       </div>
                     </div>
 
                     <div className="p-8 sm:p-10">
-                      <h3 className="text-2xl font-bold text-[#163b35] mb-3 leading-snug">
+                      <h3 className="text-2xl font-bold text-[#390066] mb-3 leading-snug">
                         {item.title}
                       </h3>
 
-                      <p className="text-xs font-semibold text-[#163b35] mb-4 bg-[#ddede7]/60 px-3.5 py-1.5 rounded-full inline-block">
+                      <p className="text-xs font-semibold text-[#390066] mb-4 bg-[#f3e8ff]/60 px-3.5 py-1.5 rounded-full inline-block">
                         Scope: {item.scope}
                       </p>
 
-                      <p className="text-sm text-[#5e6b66] leading-relaxed mb-6 font-normal">
+                      <p className="text-sm text-[#645b70] leading-relaxed mb-6 font-normal">
                         {item.description}
                       </p>
                     </div>
                   </div>
 
                   <div className="p-8 sm:p-10 pt-0">
-                    <div className="pt-4 border-t border-[#163b35]/8 flex items-center justify-between text-xs">
-                      <span className="text-[#5e6b66] font-medium">State of Qatar Approved</span>
-                      <span className="inline-flex items-center gap-1.5 font-bold text-[#163b35]">
-                        <CheckCircle2 className="w-4 h-4 text-[#163b35]" />
+                    <div className="pt-4 border-t border-[#390066]/8 flex items-center justify-between text-xs">
+                      <span className="text-[#645b70] font-medium">State of Qatar Approved</span>
+                      <span className="inline-flex items-center gap-1.5 font-bold text-[#390066]">
+                        <CheckCircle2 className="w-4 h-4 text-[#390066]" />
                         <span>Field Completed</span>
                       </span>
                     </div>
@@ -192,14 +192,14 @@ export default function ProjectsPage() {
       </section>
 
       {/* Trust & Quality Assurance Section */}
-      <section className="py-12 sm:py-16 bg-[#f7f8f5] border-b border-[#163b35]/8">
+      <section className="py-12 sm:py-16 bg-[#faf8fc] border-b border-[#390066]/8">
         <div className="max-w-7xl mx-auto px-4 sm:px-8">
           <div className="max-w-3xl mx-auto text-center mb-12">
-            <span className="text-xs font-bold text-[#5e6b66] uppercase tracking-wider">Quality Assurance</span>
-            <h2 className="text-3xl sm:text-4xl font-black text-[#163b35] mt-2 mb-4">
+            <span className="text-xs font-bold text-[#645b70] uppercase tracking-wider">Quality Assurance</span>
+            <h2 className="text-3xl sm:text-4xl font-black text-[#390066] mt-2 mb-4">
               Committed to Zero-Defect Handover
             </h2>
-            <p className="text-sm sm:text-base text-[#5e6b66] leading-relaxed">
+            <p className="text-sm sm:text-base text-[#645b70] leading-relaxed">
               From high-voltage electrical installations and deep trenching to fine architectural gypsum ceilings, 
               we ensure all client requirements are executed on time and to the highest technical benchmarks.
             </p>
@@ -208,7 +208,7 @@ export default function ProjectsPage() {
           <div className="flex justify-center">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#163b35] text-[#d8f36a] text-sm font-bold shadow-md hover:bg-[#1f4e46] transition-all transform hover:scale-105"
+              className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#390066] text-[#ff6b00] text-sm font-bold shadow-md hover:bg-[#4b0082] transition-all transform hover:scale-105"
             >
               <span>Discuss Your Qatar Project With Us</span>
               <ArrowRight className="w-4 h-4" />
