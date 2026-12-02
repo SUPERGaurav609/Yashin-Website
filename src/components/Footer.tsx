@@ -11,11 +11,11 @@ export default function Footer() {
           <div className="lg:col-span-5">
             <Link href="/" className="inline-block mb-5">
               <Image
-                src="/media/yashin-logo.png"
+                src="/media/yashin-logo.jpg"
                 alt="Yashin Facilities Management & Services W.L.L."
-                width={240}
-                height={80}
-                className="h-12 sm:h-14 w-auto object-contain"
+                width={225}
+                height={75}
+                className="h-12 sm:h-14 w-auto object-contain bg-white px-3 py-1.5"
               />
             </Link>
             <p className="text-sm text-[#ddede7]/80 leading-relaxed mb-5 max-w-sm font-normal">
