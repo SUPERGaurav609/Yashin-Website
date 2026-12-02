@@ -119,8 +119,8 @@ export default function Home() {
                     
                     {/* Floating pill badge */}
                     <div className="absolute top-3 left-3">
-                      <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#ffffff]/90 group-hover:bg-gradient-to-r from-[#ff6b00] to-[#ff5b00] text-white text-[11px] font-black tracking-tight shadow-sm transition-colors duration-300">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#390066]" />
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#ff6b00]/90 group-hover:bg-gradient-to-r from-[#ff6b00] to-[#ff5b00] text-white text-[11px] font-black tracking-tight shadow-sm transition-colors duration-300">
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#ff6b00]" />
                         <span>Core Trade</span>
                       </span>
                     </div>
