@@ -154,10 +154,10 @@ export default function Home() {
           <div className="mt-14 flex justify-center">
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#390066] hover:bg-[#260045] text-[#ff6b00] text-xs font-bold transition-all shadow-md hover:scale-105 cursor-pointer"
+              className="group inline-flex items-center gap-2 px-8 py-4 rounded-full bg-white text-[#390066] border border-[#390066]/20 text-xs font-bold transition-all shadow-md hover:bg-[#390066] hover:text-[#ff6b00] hover:border-[#390066] hover:scale-105 cursor-pointer"
             >
               <span>View Detailed Breakdown of All Services</span>
-              <ArrowRight className="w-4 h-4 text-[#ff6b00]" />
+              <ArrowRight className="w-4 h-4 text-[#390066] group-hover:text-[#ff6b00] transition-colors" />
             </Link>
           </div>
 
