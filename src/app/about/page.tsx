@@ -85,40 +85,66 @@ export default function AboutPage() {
               </RevealOnScroll>
             </div>
 
-            {/* Leadership Cards with Real Photos */}
+            {/* Managing Director's Message & Leadership Cards */}
             <div className="lg:col-span-5 space-y-6">
               <RevealOnScroll direction="right" delay={0.1}>
-                <div className="p-6 rounded-3xl bg-[#faf8fc] border border-[#390066]/8 hover:border-[#390066]/30 hover:bg-white hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 cursor-pointer flex items-center gap-5">
-                  <div className="relative w-20 h-20 rounded-2xl overflow-hidden shrink-0 border-2 border-[#390066]">
-                    <Image
-                      src="/media/md-somun-abdul.jpg"
-                      alt="Md. Somun Abdul - Managing Director"
-                      fill
-                      className="object-cover object-top"
-                    />
+                <div className="p-6 sm:p-7 rounded-3xl bg-gradient-to-br from-[#faf8fc] to-white border border-[#390066]/12 shadow-sm hover:border-[#390066]/30 hover:shadow-xl transition-all duration-300">
+                  <div className="flex items-center justify-between gap-2 mb-4">
+                    <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#390066]/8 text-[11px] font-bold text-[#390066] uppercase tracking-wider">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#ff6b00]" />
+                      Managing Director&apos;s Message
+                    </span>
                   </div>
-                  <div>
-                    <h3 className="text-lg font-bold text-[#390066]">MD. SOMUN ABDUL</h3>
-                    <p className="text-xs font-bold text-[#390066] uppercase tracking-wider">Managing Director</p>
-                    <p className="text-xs text-[#645b70] mt-1 font-medium">Yashin Facilities Management and Services W.L.L.</p>
+
+                  <blockquote className="pl-4 border-l-2 border-[#ff6b00] text-sm text-[#4a4254] leading-relaxed italic mb-5">
+                    &ldquo;At Yashin Facilities Management, our commitment is built on trust, precision, and people. Since 2014, we have strived to deliver dependable engineering, maintenance, and hospitality solutions that support Qatar&apos;s growth with uncompromising quality and safety.&rdquo;
+                  </blockquote>
+
+                  <div className="flex items-center gap-4 pt-4 border-t border-[#390066]/10">
+                    <div className="relative w-20 h-24 rounded-2xl overflow-hidden shrink-0 border-2 border-[#390066] shadow-md bg-white">
+                      <Image
+                        src="/media/md-somun-abdul.jpg"
+                        alt="Md. Somun Abdul - Managing Director"
+                        fill
+                        sizes="80px"
+                        className="object-cover object-top"
+                      />
+                    </div>
+                    <div>
+                      <h3 className="text-lg font-extrabold text-[#390066] leading-tight">MD. SOMUN ABDUL</h3>
+                      <p className="text-xs font-bold text-[#ff6b00] uppercase tracking-wider mt-0.5">Managing Director</p>
+                      <p className="text-xs text-[#645b70] mt-1 font-medium">Yashin Facilities Management and Services W.L.L.</p>
+                    </div>
                   </div>
                 </div>
               </RevealOnScroll>
 
               <RevealOnScroll direction="right" delay={0.2}>
-                <div className="p-6 rounded-3xl bg-[#faf8fc] border border-[#390066]/8 hover:border-[#390066]/30 hover:bg-white hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 cursor-pointer flex items-center gap-5">
-                  <div className="relative w-20 h-20 rounded-2xl overflow-hidden shrink-0 border-2 border-[#f3e8ff]">
-                    <Image
-                      src="/media/omar-faruk.jpg"
-                      alt="Omar Faruk - Operations Supervisor"
-                      fill
-                      className="object-cover object-top"
-                    />
-                  </div>
-                  <div>
-                    <h3 className="text-lg font-bold text-[#390066]">OMAR FARUK</h3>
-                    <p className="text-xs font-bold text-[#390066] uppercase tracking-wider">Operations Supervisor</p>
-                    <p className="text-xs text-[#645b70] mt-1 font-medium">Field Projects, Logistics & Safety Standards</p>
+                <div className="p-6 rounded-3xl bg-[#faf8fc] border border-[#390066]/10 hover:border-[#390066]/30 hover:bg-white hover:shadow-xl transition-all duration-300">
+                  <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#390066]/8 text-[11px] font-bold text-[#390066] uppercase tracking-wider mb-3">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#390066]" />
+                    Operations Note
+                  </span>
+
+                  <p className="pl-4 border-l-2 border-[#390066]/25 text-xs sm:text-sm text-[#4a4254] leading-relaxed italic mb-4">
+                    &ldquo;Every site we manage is backed by disciplined field supervision, timely logistics, and strict QHSE standards from day one.&rdquo;
+                  </p>
+
+                  <div className="flex items-center gap-4 pt-3 border-t border-[#390066]/10">
+                    <div className="relative w-16 h-20 rounded-2xl overflow-hidden shrink-0 border-2 border-[#390066]/25 shadow-sm bg-white">
+                      <Image
+                        src="/media/omar-faruk.jpg"
+                        alt="Omar Faruk - Operations Supervisor"
+                        fill
+                        sizes="64px"
+                        className="object-cover object-top"
+                      />
+                    </div>
+                    <div>
+                      <h3 className="text-base font-extrabold text-[#390066] leading-tight">OMAR FARUK</h3>
+                      <p className="text-xs font-bold text-[#ff6b00] uppercase tracking-wider mt-0.5">Operations Supervisor</p>
+                      <p className="text-xs text-[#645b70] mt-1 font-medium">Field Projects, Logistics &amp; Safety Standards</p>
+                    </div>
                   </div>
                 </div>
               </RevealOnScroll>
