@@ -84,69 +84,6 @@ export default function ContactPage() {
       {/* Main Interactive Form */}
       <ContactSection />
 
-      {/* Direct Leadership & Key Contact Persons with Real Photos */}
-      <section className="py-12 sm:py-16 bg-white border-t border-[#390066]/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-8">
-          <div className="max-w-2xl mb-12">
-            <span className="text-xs font-bold text-[#645b70] uppercase tracking-wider">Executive Management</span>
-            <h2 className="text-3xl sm:text-4xl font-bold text-[#390066] mt-2">
-              Speak Directly with Leadership
-            </h2>
-            <p className="text-sm text-[#645b70] mt-2">
-              For major contracting ventures, tenders, and multi-facility partnerships in Qatar.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl">
-            <div className="p-8 rounded-3xl bg-[#faf8fc] border border-[#390066]/10 hover:border-[#390066]/30 hover:shadow-lg transition-all">
-              <div className="flex items-center gap-4 mb-4">
-                <div className="relative w-16 h-16 rounded-2xl overflow-hidden shrink-0 border-2 border-[#390066]">
-                  <Image
-                    src="/media/md-somun-abdul.jpg"
-                    alt="Md. Somun Abdul"
-                    fill
-                    className="object-cover object-top"
-                  />
-                </div>
-                <div>
-                  <h4 className="text-lg font-bold text-[#390066]">MD. SOMUN ABDUL</h4>
-                  <p className="text-xs font-bold text-[#390066] uppercase tracking-wider">Managing Director</p>
-                </div>
-              </div>
-              <p className="text-xs text-[#645b70] leading-relaxed mb-4">
-                Available for corporate consultations, joint ventures, and high-value tender agreements across Qatar.
-              </p>
-              <div className="pt-3 border-t border-[#390066]/10 text-xs text-[#390066] font-semibold">
-                Phone: +974 7771 5332
-              </div>
-            </div>
-
-            <div className="p-8 rounded-3xl bg-[#faf8fc] border border-[#390066]/10 hover:border-[#390066]/30 hover:shadow-lg transition-all">
-              <div className="flex items-center gap-4 mb-4">
-                <div className="relative w-16 h-16 rounded-2xl overflow-hidden shrink-0 border-2 border-[#f3e8ff]">
-                  <Image
-                    src="/media/omar-faruk.jpg"
-                    alt="Omar Faruk"
-                    fill
-                    className="object-cover object-top"
-                  />
-                </div>
-                <div>
-                  <h4 className="text-lg font-bold text-[#390066]">OMAR FARUK</h4>
-                  <p className="text-xs font-bold text-[#390066] uppercase tracking-wider">Operations Supervisor</p>
-                </div>
-              </div>
-              <p className="text-xs text-[#645b70] leading-relaxed mb-4">
-                On-site logistics coordinator, technical supervision, safety enforcement, and emergency callouts.
-              </p>
-              <div className="pt-3 border-t border-[#390066]/10 text-xs text-[#390066] font-semibold">
-                Phone: +974 7776 2177
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <Footer />
     </main>
   );
