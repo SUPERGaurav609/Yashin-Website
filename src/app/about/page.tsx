@@ -55,23 +55,6 @@ export default function AboutPage() {
       {/* SECTION 1: About Us Narrative with Banner Image */}
       <section className="py-12 sm:py-16 bg-white border-b border-[#390066]/8">
         <div className="max-w-7xl mx-auto px-4 sm:px-8">
-          
-          {/* Top Banner Image of Collaboration */}
-          <RevealOnScroll direction="up">
-            <div className="relative w-full h-72 sm:h-96 rounded-3xl overflow-hidden mb-16 shadow-lg">
-              <Image
-                src="/media/Gemini_Generated_Image_28mi0w28mi0w28mi.png"
-                alt="Yashin Corporate Engineering and Qatar Construction Leadership"
-                fill
-                className="object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#390066]/80 via-transparent to-transparent flex items-end p-8">
-                <span className="px-4 py-2 rounded-full bg-[#ffffff]/90 backdrop-blur-xs text-xs font-bold text-[#390066]">
-                  Over a Decade of Contracting Excellence Across Qatar
-                </span>
-              </div>
-            </div>
-          </RevealOnScroll>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             
