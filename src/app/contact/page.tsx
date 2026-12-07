@@ -102,10 +102,10 @@ export default function ContactPage() {
               <div className="flex items-center gap-4 mb-4">
                 <div className="relative w-16 h-16 rounded-2xl overflow-hidden shrink-0 border-2 border-[#390066]">
                   <Image
-                    src="/media/aboutus.png"
+                    src="/media/md-somun-abdul.jpg"
                     alt="Md. Somun Abdul"
                     fill
-                    className="object-cover"
+                    className="object-cover object-top"
                   />
                 </div>
                 <div>
@@ -125,10 +125,10 @@ export default function ContactPage() {
               <div className="flex items-center gap-4 mb-4">
                 <div className="relative w-16 h-16 rounded-2xl overflow-hidden shrink-0 border-2 border-[#f3e8ff]">
                   <Image
-                    src="/media/aboutus (2).png"
+                    src="/media/omar-faruk.jpg"
                     alt="Omar Faruk"
                     fill
-                    className="object-cover"
+                    className="object-cover object-top"
                   />
                 </div>
                 <div>

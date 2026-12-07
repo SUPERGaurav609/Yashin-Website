@@ -184,11 +184,11 @@ export default function AboutSection() {
               <div className="flex items-center gap-5 p-5 rounded-2xl bg-[#390066] border border-[#f3e8ff]/10">
                 <div className="relative w-20 h-20 rounded-2xl overflow-hidden shrink-0 border border-[#f3e8ff]/20 shadow-md bg-white">
                   <Image
-                    src="/media/aboutus.png"
+                    src="/media/md-somun-abdul.jpg"
                     alt="Md. Somun Abdul - Managing Director"
                     fill
                     sizes="80px"
-                    className="object-cover"
+                    className="object-cover object-top"
                   />
                 </div>
                 <div>
@@ -201,11 +201,11 @@ export default function AboutSection() {
               <div className="flex items-center gap-5 p-5 rounded-2xl bg-[#390066] border border-[#f3e8ff]/10">
                 <div className="relative w-20 h-20 rounded-2xl overflow-hidden shrink-0 border border-[#f3e8ff]/20 shadow-md bg-white">
                   <Image
-                    src="/media/aboutus (2).png"
+                    src="/media/omar-faruk.jpg"
                     alt="Omar Faruk - Operational Supervisor"
                     fill
                     sizes="80px"
-                    className="object-cover"
+                    className="object-cover object-top"
                   />
                 </div>
                 <div>

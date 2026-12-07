@@ -108,10 +108,10 @@ export default function AboutPage() {
                 <div className="p-6 rounded-3xl bg-[#faf8fc] border border-[#390066]/8 hover:border-[#390066]/30 hover:bg-white hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 cursor-pointer flex items-center gap-5">
                   <div className="relative w-20 h-20 rounded-2xl overflow-hidden shrink-0 border-2 border-[#390066]">
                     <Image
-                      src="/media/aboutus.png"
+                      src="/media/md-somun-abdul.jpg"
                       alt="Md. Somun Abdul - Managing Director"
                       fill
-                      className="object-cover"
+                      className="object-cover object-top"
                     />
                   </div>
                   <div>
@@ -126,10 +126,10 @@ export default function AboutPage() {
                 <div className="p-6 rounded-3xl bg-[#faf8fc] border border-[#390066]/8 hover:border-[#390066]/30 hover:bg-white hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 cursor-pointer flex items-center gap-5">
                   <div className="relative w-20 h-20 rounded-2xl overflow-hidden shrink-0 border-2 border-[#f3e8ff]">
                     <Image
-                      src="/media/aboutus (2).png"
+                      src="/media/omar-faruk.jpg"
                       alt="Omar Faruk - Operations Supervisor"
                       fill
-                      className="object-cover"
+                      className="object-cover object-top"
                     />
                   </div>
                   <div>
