@@ -171,54 +171,6 @@ export default function AboutSection() {
 
         </div>
 
-        {/* Leadership Spotlight with High-Res Executive Portraits from media */}
-        <RevealOnScroll direction="up" delay={0.35}>
-          <div className="p-8 sm:p-10 rounded-3xl bg-[#260045] border border-[#f3e8ff]/10">
-            <div className="max-w-2xl mb-8">
-              <span className="text-xs font-bold text-[#ff6b00] uppercase tracking-wider">Qatar Executive Leadership</span>
-              <h3 className="text-2xl sm:text-3xl font-black text-white mt-1">Guiding Precision & Vision</h3>
-            </div>
-            
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              
-              <div className="flex items-center gap-5 p-5 rounded-2xl bg-[#390066] border border-[#f3e8ff]/10">
-                <div className="relative w-20 h-20 rounded-2xl overflow-hidden shrink-0 border border-[#f3e8ff]/20 shadow-md bg-white">
-                  <Image
-                    src="/media/md-somun-abdul.jpg"
-                    alt="Md. Somun Abdul - Managing Director"
-                    fill
-                    sizes="80px"
-                    className="object-cover object-top"
-                  />
-                </div>
-                <div>
-                  <h4 className="text-lg font-bold text-white">Md. Somun Abdul</h4>
-                  <p className="text-xs text-[#ff6b00] font-semibold mt-0.5">Managing Director</p>
-                  <p className="text-xs text-[#f3e8ff]/60 mt-1">Overall corporate leadership, strategic vision, and operations in Qatar.</p>
-                </div>
-              </div>
-
-              <div className="flex items-center gap-5 p-5 rounded-2xl bg-[#390066] border border-[#f3e8ff]/10">
-                <div className="relative w-20 h-20 rounded-2xl overflow-hidden shrink-0 border border-[#f3e8ff]/20 shadow-md bg-white">
-                  <Image
-                    src="/media/omar-faruk.jpg"
-                    alt="Omar Faruk - Operational Supervisor"
-                    fill
-                    sizes="80px"
-                    className="object-cover object-top"
-                  />
-                </div>
-                <div>
-                  <h4 className="text-lg font-bold text-white">Omar Faruk</h4>
-                  <p className="text-xs text-[#ff6b00] font-semibold mt-0.5">Operational Supervisor</p>
-                  <p className="text-xs text-[#f3e8ff]/60 mt-1">On-site technical supervision, trade crew management, and QHSE compliance.</p>
-                </div>
-              </div>
-
-            </div>
-          </div>
-        </RevealOnScroll>
-
       </div>
     </section>
   );
